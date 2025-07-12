@@ -1,0 +1,7 @@
+The lifesaver project includes 2 sections: Software and Hardware, the software is mainly the flutter application, it's designed to be able to add friends, monitor health, notify friends in case of emergency in addition to other features but this wouldn't be possible without the hardware.
+microprocessor used: esp32
+heartbeat sensor: max30102
+IR sensor: mlx90614
+Gyroscope: mpu6050
+
+the sensors are attached to the microprocessor, the ESP32 then reads the data from the sensors and parses the data as a JSON file which is then sent to the  flutter app as the ESP32 is connected to the app via Bluetooth serial. the data is then passed through a decision tree constantly which determines whether the data indicates a crisis or not. the logic for the decision tree could be found within the app.
