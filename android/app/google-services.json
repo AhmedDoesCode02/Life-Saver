@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "867516592518",
+    "project_id": "life-saver-3d2fd",
+    "storage_bucket": "life-saver-3d2fd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:867516592518:android:b50c085854d26784187c07",
+        "android_client_info": {
+          "package_name": "com.example.emergency_wristband"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9VlXNv9o0fEgU8m1QJC0xvcJRvFHHZiY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

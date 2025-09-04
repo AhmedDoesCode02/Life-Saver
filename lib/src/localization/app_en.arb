@@ -1,0 +1,6 @@
+{
+  "appTitle": "emergency_wristband",
+  "@appTitle": {
+    "description": "The title of the application"
+  }
+}
